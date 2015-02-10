@@ -30,6 +30,5 @@
         
         ## Test
         
-        [Download](https://github.com/ThemeFuse/Unyson-{ExtensionName}-Extension/releases/tag/v1.x.x) 
-        and extract in `framework/extensions/{extension-name}/`
+        [Download](https://github.com/ThemeFuse/Unyson-{ExtensionName}-Extension/releases/tag/v1.x.x) and extract in `framework/extensions/{extension-name}/`
         ```
